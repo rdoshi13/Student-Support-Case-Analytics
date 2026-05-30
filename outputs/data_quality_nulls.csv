@@ -1,0 +1,4 @@
+issue,issue_count
+cases.owner_agent_id,3
+cases.sla_policy_id,2
+cases.first_response_at for non-new case,1

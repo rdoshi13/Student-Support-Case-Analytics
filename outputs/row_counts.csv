@@ -1,0 +1,9 @@
+table_name,rows
+agents,35
+case_events,7298
+case_tags,1959
+cases,1200
+sla_policies,100
+staging_case_import,5
+students,250
+teams,5

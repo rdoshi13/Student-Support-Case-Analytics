@@ -1,0 +1,8 @@
+team_name,day_of_week,case_count,first_response_sla_hit_pct
+Financial Aid,Sun,45,64.4
+Financial Aid,Mon,160,18.8
+Financial Aid,Tue,47,74.5
+Financial Aid,Wed,41,85.4
+Financial Aid,Thu,40,82.5
+Financial Aid,Fri,42,21.4
+Financial Aid,Sat,33,18.2

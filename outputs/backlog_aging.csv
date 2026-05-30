@@ -1,0 +1,16 @@
+team_name,aging_bucket,open_cases
+Academic Advising,3-7 days,6
+Academic Advising,8-14 days,10
+Academic Advising,15+ days,65
+Financial Aid,3-7 days,17
+Financial Aid,8-14 days,24
+Financial Aid,15+ days,121
+Housing,3-7 days,1
+Housing,8-14 days,5
+Housing,15+ days,33
+IT Help Desk,3-7 days,2
+IT Help Desk,8-14 days,9
+IT Help Desk,15+ days,90
+Registrar,3-7 days,2
+Registrar,8-14 days,5
+Registrar,15+ days,40
